@@ -37,7 +37,7 @@ My portfolio focuses on highly technical, deeply engineered projects that span s
 * Writing the core system entirely in `Rust`, leveraging Foreign Function Interfaces (FFI) to bind with `LVGL` to drive the physical GUI.
 * Features a highly sophisticated predictive mixed-gas engine for the Bühlmann ZHL-16C algorithm, including support for Gradient Factors (GF).
 
-#### 🏗️ [Claw Machine Repo](https://github.com/NicViviers/ClawMachine) - *Custom Robotics Integration*
+#### 🏗️ [Claw Machine](https://github.com/NicViviers/ClawMachine) - *Custom Robotics Integration*
 **Stack:** `Electronic Engineering`, `Raspberry Pi`, `Microcontrollers`
 * Engineered and fabricated a fully functional claw machine from scratch.
 * Designed the physical electronic architecture, integrating and orchestrating stepper motors, limit switches, and external sensors.
