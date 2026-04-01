@@ -57,15 +57,6 @@ My portfolio focuses on highly technical, deeply engineered projects that span s
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NicViviers&show_icons=true&theme=radical&hide_border=true" alt="Nic's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NicViviers&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
 ### 📬 Let's Connect
 
 Always open to discussing systems engineering, hardware integrations, asynchronous architecture, or scuba diving! 
